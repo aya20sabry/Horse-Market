@@ -8,6 +8,8 @@ import whyus from "../assets/whyus.png";
 import Store1 from "../assets/Store1.png";
 import Store2 from "../assets/Store2.png";
 import logo from "../assets/logo.png";
+import logo2 from "../assets/logo2.png";
+
 import { useTranslation } from "react-i18next";
 
 export default function WHYUS() {
@@ -127,21 +129,21 @@ export default function WHYUS() {
 
             <div className="relative z-10 grid lg:grid-cols-2 items-center px-10 lg:px-16 py-14">
               {/* Phones */}
-              <div className="flex justify-center lg:justify-start">
+              <div className="flex justify-center ">
                 <div className="relative h-[420px] w-[340px]">
                   {/* Left phone screen — replace `logo` with a real app-screenshot image when ready */}
                   <img
                     src={logo}
                     alt={t("footer.logoAlt")}
-                    className="absolute object-contain rounded-[26px] rotate-[-6deg]"
-                    style={{ left: "14%", top: "20%", width: "29%", height: "62%" }}
+                    className="absolute object-contain  rounded-[26px] rotate-[-6deg]"
+                    style={{ left: "0%", top: "20%", width: "29%", height: "62%" }}
                   />
                   {/* Right phone screen */}
                   <img
-                    src={logo}
+                    src={logo2}
                     alt={t("footer.logoAlt")}
-                    className="absolute object-contain rounded-[26px] rotate-[8deg]"
-                    style={{ left: "41%", top: "37%", width: "29%", height: "59%" }}
+                    className="absolute object-contain ms-18 rounded-[26px] rotate-[8deg]"
+                    style={{ left: "41%", top: "17%", width: "29%", height: "59%" }}
                   />
                 </div>
               </div>
