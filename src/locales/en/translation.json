@@ -1,0 +1,168 @@
+{
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "services": "Services",
+      "blog": "Blog",
+      "contact": "Contact Us",
+      "toggleTheme": "Toggle theme",
+      "openMenu": "Open menu",
+      "langAr": "العربية",
+      "langEn": "English"
+    },
+    "hero": {
+      "title": "Horse Market Platform",
+      "subtitlePrefix": "Professionalism",
+      "subtitleMid": ". Trust .",
+      "subtitleSuffix": "Passion",
+      "description": "An all-in-one platform to buy and sell horses, watch live auctions, and connect with horse enthusiasts in one place.",
+      "learnMore": "Learn More",
+      "browseMarket": "Browse Market",
+      "customPlatformTitle": "A Tailored Platform",
+      "customPlatformDesc": "For Everyone"
+    },
+    "audiences": {
+      "advertisers": "Advertisers",
+      "traders": "Traders",
+      "stableOwners": "Stable Owners",
+      "brokers": "Brokers",
+      "visitors": "Visitors"
+    },
+    "about": {
+      "eyebrow": "About Us",
+      "headline": "Where authenticity meets innovation in the world of horses",
+      "title": "Everything about horses... in one platform",
+      "paragraph1": "At Souq Al Khail, we believe the purebred Arabian horse isn't just a commodity — it's a value, a history, and a way to build a genuine bond between seller and buyer. We designed our platform to cut through the noise, putting quality first and trust above quantity.",
+      "paragraph2": "We bring together everyone who cares about the world of horses — advertisers, traders, stable owners, and visitors — through a smooth, secure digital experience from the first step to closing the deal.",
+      "missionTitle": "Our Mission",
+      "missionText": "We deliver comprehensive services that meet the horse community's needs with the highest standards of professionalism.",
+      "goalsTitle": "Our Goals",
+      "goalsText": "We help make buying and selling easier and connect users with complete safety.",
+      "experienceYears": "+10",
+      "experienceLabel": "Years of Experience",
+      "mainImageAlt": "Rider with his horse",
+      "smallImageAlt": "Horses running"
+    },
+    "services": {
+      "eyebrow": "Our Services",
+      "headline": "Everything you need in one place to manage, buy, and sell horses",
+      "items": {
+        "liveStreaming": {
+          "title": "Live Streaming",
+          "desc": "Live streaming of auction sessions, letting you follow listings and preview horses easily from anywhere."
+        },
+        "liveAuctions": {
+          "title": "Create Live Auctions",
+          "desc": "Set up professional live horse auctions with full oversight and clear essential information for bidders."
+        },
+        "verifiedListing": {
+          "title": "Verified Listings & Guarantee",
+          "desc": "Documented, verified horse listings with a guarantee, giving buyers the highest level of peace of mind."
+        },
+        "createMarket": {
+          "title": "Build Your Market",
+          "desc": "Create a market under your own brand to list every kind of horse and run your trade with full flexibility."
+        }
+      }
+    },
+    "whyus": {
+      "eyebrow": "Why Choose Us",
+      "headline": "A trusted platform that brings everything about the world of horses together in one place",
+      "imageAlt": "Horse rider",
+      "appDownloadLabel": "Download",
+      "appDownloadTitle": "Our App Now",
+      "appDownloadDesc": "A complete horse-world experience in your hands",
+      "googlePlayAlt": "Google Play",
+      "appStoreAlt": "App Store",
+      "left": {
+        "professionalListing": {
+          "title": "Professional Horse Listings",
+          "desc": "Precise tools and detailed previews that reflect each horse's true value"
+        },
+        "integratedServices": {
+          "title": "Integrated Services",
+          "desc": "Everything you need to complete buying and selling, hassle-free"
+        },
+        "modernExperience": {
+          "title": "Modern Digital Experience",
+          "desc": "An easy design that makes everything you need effortless to reach"
+        }
+      },
+      "right": {
+        "trustedPlatform": {
+          "title": "Trusted Platform",
+          "desc": "A trust-granting authority, certified and verified by all users"
+        },
+        "electronicAuctions": {
+          "title": "Electronic Auctions",
+          "desc": "A smooth, secure, and competitive bidding experience for enthusiasts"
+        },
+        "directContact": {
+          "title": "Direct Contact",
+          "desc": "Easy communication with advertisers and experts right on the platform"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Customer Reviews",
+      "headline": "Real experiences from Souq Al Khail users and their trust in our platform",
+      "items": {
+        "t1": {
+          "name": "Mohammed Al-Otaibi",
+          "role": "Horse Breeder",
+          "text": "An excellent, easy-to-use platform. I was able to list my horses and reach serious buyers in a short time — a genuinely professional experience."
+        },
+        "t2": {
+          "name": "Saud Al-Harbi",
+          "role": "Stable Owner",
+          "text": "What stands out most is the trust and verification. Every detail about the horse is clear, and contacting the seller is direct and fast with no middlemen."
+        },
+        "t3": {
+          "name": "Fahad Al-Qahtani",
+          "role": "Bidder",
+          "text": "Live auctions changed the way I approach buying horses — real-time tracking and instant results. I recommend every stable owner try it."
+        }
+      }
+    },
+    "blog": {
+      "eyebrow": "Blog",
+      "headline": "Real experiences from Souq Al Khail users and their trust in our platform",
+      "items": {
+        "b1": {
+          "title": "Small Horses for Sale: 7 Tips for Choosing the Right Horse",
+          "date": "Aug 08, 2026"
+        },
+        "b2": {
+          "title": "How to Assess a Horse's Health Before Buying: A Practical Guide",
+          "date": "Aug 08, 2026"
+        },
+        "b3": {
+          "title": "Your Complete Guide to Joining Your First Online Horse Auction",
+          "date": "Aug 08, 2026"
+        }
+      }
+    },
+    "contact": {
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter your first name",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter your last name",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "message": "Message",
+      "messagePlaceholder": "Enter your message...",
+      "send": "Send",
+      "successAlert": "Your message has been sent successfully",
+      "imageAlt": "Contact form"
+    },
+    "footer": {
+      "description": "An all-in-one platform bringing together horse owners and enthusiasts to make buying, selling, and live auctions easy, with the highest standards of professionalism and safety.",
+      "quickLinksTitle": "Quick Links",
+      "otherInfoTitle": "Other Information",
+      "address": "Saudi Arabia, Dammam - Eastern Khobar",
+      "copyright": "© 2026 Souq Al Khail. All rights reserved.",
+      "logoAlt": "Souq Al Khail logo"
+    }
+  }
