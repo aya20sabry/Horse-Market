@@ -16,8 +16,8 @@ export default function About() {
         <span className="text-sm text-base font-almarai">{t("about.eyebrow")}</span>
 
         <div className="flex items-center justify-center mt-2">
-          <div className="w-20 h-[2px] bg-red-600 relative">
-            <span className="absolute left-1/2 -translate-x-1/2 -top-[3px] w-2 h-2 rounded-full bg-red-600"></span>
+          <div className="w-20 h-[2px] bg-[#616161] relative">
+            <span className="absolute left-1/2 -translate-x-1/2 -top-[3px] w-2 h-2 rounded-full bg-[#616161]"></span>
           </div>
         </div>
 
@@ -42,11 +42,11 @@ export default function About() {
           <div className="grid grid-cols-2 gap-5">
             <div className={`rounded-2xl p-5`}>
               <div className="flex">
-                <div className="w-12 h-12 rounded-3xl bg-[#B8860B1A] text-[#D32F2F] flex items-center justify-center mb-4">
+                <div className="w-12 h-12 rounded-3xl bg-[#616161] text-[#2B2B2B] flex items-center justify-center mb-4">
                   <Mail size={22} />
                 </div>
 
-                <h4 className="font-bold text-base font-almarai pt-3 px-2 text-[#D32F2F] text-sm mb-2">
+                <h4 className="font-bold text-base font-almarai pt-3 px-2 text-[#616161] text-sm mb-2">
                   {t("about.missionTitle")}
                 </h4>
               </div>
@@ -56,11 +56,11 @@ export default function About() {
             </div>
             <div className={`rounded-2xl p-5`}>
               <div className="flex">
-                <div className="w-12 h-12 rounded-3xl bg-[#B8860B1A] text-[#D32F2F] flex items-center justify-center mb-4">
+                <div className="w-12 h-12 rounded-3xl bg-[#616161] text-[#2B2B2B] flex items-center justify-center mb-4">
                   <Target size={22} />
                 </div>
 
-                <h4 className="font-bold text-[#D32F2F] pt-3 px-2 text-sm mb-2">
+                <h4 className="font-bold text-[#616161] pt-3 px-2 text-sm mb-2">
                   {t("about.goalsTitle")}
                 </h4>
               </div>
@@ -81,8 +81,8 @@ export default function About() {
             />
 
             {/* +10 CARD */}
-            <div className="absolute -top-5 -right-5 bg-[#0B0B0B] from-red-600 to-red-800 rounded-2xl px-2 py-2 text-white shadow-2xl border border-[#0B0B0B] min-w-[110px] text-center">
-              <div className="bg-[#D32F2F] px-14 py-6 rounded-2xl">
+            <div className="absolute -top-5 -right-5 bg-gradient-to-r to-[#616161] from-[#2B2B2B]   rounded-2xl px-2 py-2 text-white shadow-2xl border border-[#0B0B0B] min-w-[110px] text-center">
+              <div className=" to-[#2B2B2B] from-[#2B2B2B]] px-14 py-6 rounded-2xl">
                 <div className="font-display text-3xl font-black leading-none mb-1">
                   {t("about.experienceYears")}
                 </div>

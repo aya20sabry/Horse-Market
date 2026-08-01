@@ -26,8 +26,8 @@ export default function WHYUS() {
             <p className="text-base font-almarai text-sm">{t("whyus.eyebrow")}</p>
 
             <div className="flex justify-center mt-3 mb-5">
-              <div className="w-20 h-[2px] bg-red-600 relative">
-                <span className="absolute left-1/2 -translate-x-1/2 -top-[3px] w-2 h-2 rounded-full bg-red-600"></span>
+              <div className="w-20 h-[2px] bg-[#616161] relative">
+                <span className="absolute left-1/2 -translate-x-1/2 -top-[3px] w-2 h-2 rounded-full bg-[#616161]"></span>
               </div>
             </div>
 
@@ -45,7 +45,7 @@ export default function WHYUS() {
                   <div
                     className="w-10 h-10 rounded-full flex items-center justify-center shrink-0"
                     style={{
-                      background: "#8B2027",
+                      background: "#616161",
                       boxShadow: "0 0 0 1px rgba(255,70,70,.18)",
                     }}
                   >
@@ -68,7 +68,7 @@ export default function WHYUS() {
             {/* CENTER IMAGE */}
             <div className="flex justify-center">
               <div className="relative">
-                <div className="absolute inset-0 rounded-[160px] bg-red-600/10 blur-3xl"></div>
+                <div className="absolute inset-0 rounded-[160px] bg-[#616161] blur-3xl"></div>
 
                 <div className="w-[300px] h-[430px] overflow-hidden rounded-[160px] relative z-10">
                   <img
@@ -100,7 +100,7 @@ export default function WHYUS() {
                   <div
                     className="w-10 h-10 rounded-full flex items-center justify-center shrink-0"
                     style={{
-                      background: "#8B2027",
+                      background: "#616161",
                       boxShadow: "0 0 0 1px rgba(255,70,70,.18)",
                     }}
                   >
@@ -130,30 +130,29 @@ export default function WHYUS() {
             <div className="relative z-10 grid lg:grid-cols-2 items-center px-10 lg:px-16 py-14">
               {/* Phones */}
               <div className="flex justify-center ">
-                <div className="relative h-[420px] w-[340px]">
-                  {/* Left phone screen — replace `logo` with a real app-screenshot image when ready */}
-                  <img
-                    src={logo}
-                    alt={t("footer.logoAlt")}
-                    className="absolute object-contain  rounded-[26px] rotate-[-6deg]"
-                    style={{ left: "0%", top: "20%", width: "29%", height: "62%" }}
-                  />
-                  {/* Right phone screen */}
-                  <img
-                    src={logo2}
-                    alt={t("footer.logoAlt")}
-                    className="absolute object-contain ms-18 rounded-[26px] rotate-[8deg]"
-                    style={{ left: "41%", top: "17%", width: "29%", height: "59%" }}
-                  />
+              <div className="hidden lg:flex justify-center">
+             <div className="relative h-[420px] w-[340px]">
+              <img
+               src={logo}
+               alt={t("footer.logoAlt")}
+               className="absolute object-contain rounded-[26px] rotate-[-6deg]"
+               style={{ left: "0%", top: "20%", width: "29%", height: "62%" }} />
+
+               <img
+                src={logo2}
+                alt={t("footer.logoAlt")}
+                className="absolute object-contain rounded-[26px] rotate-[8deg]"
+               style={{ left: "41%", top: "17%", width: "29%", height: "59%" }} />
                 </div>
-              </div>
+               </div>
+               </div>
 
               {/* Content */}
               <div className="text-center lg:text-right">
                 <p className="text-white font-almarai mb-3">{t("whyus.appDownloadLabel")}</p>
 
                 <h2 className="text-4xl font-almarai font-black text-white leading-[1.4] mb-6">
-                  <span className="text-[#D32F2F] font-almarai">{t("whyus.appDownloadTitle")}</span>
+                  <span className="text-[#616161] font-almarai">{t("whyus.appDownloadTitle")}</span>
                   <br />
                 </h2>
 

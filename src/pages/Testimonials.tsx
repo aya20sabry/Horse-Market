@@ -24,8 +24,8 @@ export default function Testimonials() {
         <span className="text-sm text-base font-almarai font-medium">{t("testimonials.eyebrow")}</span>
 
         <div className="flex items-center justify-center mt-2">
-          <div className="w-20 h-[2px] bg-red-600 relative">
-            <span className="absolute left-1/2 -translate-x-1/2 -top-[3px] w-2 h-2 rounded-full bg-red-600"></span>
+          <div className="w-20 h-[2px] bg-[#616161] relative">
+            <span className="absolute left-1/2 -translate-x-1/2 -top-[3px] w-2 h-2 rounded-full bg-[#616161]"></span>
           </div>
         </div>
         <div className="text-sm font-almarai mt-4 text-base font-medium">{t("testimonials.headline")}</div>

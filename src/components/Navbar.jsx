@@ -13,7 +13,7 @@ export default function Navbar() {
   return (
     <>
       {/* TOP BAR */}
-      <div className={`${isDark ? "bg-gradient-to-l from-red-950 to-neutral-950" : "bg-gradient-to-l from-red-700 to-stone-200"} py-2 text-xs ${isDark ? "text-stone-200" : "text-white"}`}>
+      <div className={`${isDark ? "bg-[#2B2B2B] from-red-950 to-neutral-950" : "bg-[#8E8E8E] from-red-700 to-stone-200"} py-2 text-xs ${isDark ? "text-stone-200" : "text-white"}`}>
         <div className="max-w-6xl mx-auto px-7 flex items-center justify-between">
           <div  className="flex px-6">
           <span className="flex  font-almarai px-2 sm:flex items-center gap-1.5"><Phone size={13} /> 0549119257</span>

@@ -60,15 +60,15 @@ export default function Footer() {
           <h5 className="font-bold font-almarai text-base mb-5">{t("footer.otherInfoTitle")}</h5>
           <ul className="flex flex-col gap-4">
             <li className={`flex items-center gap-2.5 text-sm text-base`}>
-              <Mail size={16} className="text-red-600" />
+              <Mail size={16} className="text-[#616161]" />
               info@horse.com
             </li>
             <li className={`flex items-center gap-2.5 text-sm text-base`}>
-              <Phone size={16} className="text-red-600" />
+              <Phone size={16} className="text-[#616161]" />
               0549119257
             </li>
             <li className={`flex items-center gap-2.5 text-sm text-base`}>
-              <MapPin size={16} className="text-red-600" />
+              <MapPin size={16} className="text-[#616161]" />
               {t("footer.address")}
             </li>
           </ul>

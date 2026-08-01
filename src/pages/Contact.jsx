@@ -16,7 +16,7 @@ export default function Contact() {
   return (
     <section id="contact" className="py-24">
       <div className="max-w-7xl mx-auto">
-        <div className="rounded-[30px] border border-[#5A1118] overflow-hidden ">
+        <div className="rounded-[30px] border border-[#616161] overflow-hidden ">
           <div className="grid lg:grid-cols-2">
             {/* IMAGE */}
             <div className="p-6">
@@ -95,12 +95,12 @@ export default function Contact() {
                   <button
                     type="submit"
                     onClick={handleSubmit}
-                    className="bg-[#C92A34] font-almarai hover:bg-[#b1212b] mb-10 transition px-10 mx-11 py-3 rounded text-white text-sm font-bold"
+                    className="bg-[#616161] font-almarai hover:bg-[#616161] mb-10 transition px-10 mx-11 py-3 rounded text-white text-sm font-bold"
                   >
                     {t("contact.send")}
                   </button>
 
-                  <Send size={28} className="absolute -right-10 top-17 text-red-500 rotate-[25deg]" />
+                  <Send size={28} className="absolute -right-10 top-17 text-[#616161] rotate-[25deg]" />
 
                   <svg className="mt-3 -mr-4" width="220" height="70" viewBox="0 0 220 70" fill="none">
                     <path

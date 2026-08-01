@@ -13,7 +13,7 @@ import Services from "./Services";
 import Blog from "./Blog";
 import Contact from "./Contact";
 import Hero from "../assets/Hero.png";
-import logo from "../assets/logo.png";
+import logo2 from "../assets/logo2.png";
 import { useTranslation } from "react-i18next";
 
 export default function Home() {
@@ -52,7 +52,7 @@ export default function Home() {
           <div className="max-w-6xl mx-auto px-5 sm:px-7 flex items-center justify-between">
             {/* Logo */}
             <Link to="/" className="text-white font-black text-xl shrink-0">
-              <img src={logo} alt="logo" width={40} height={40} className="sm:w-[45px] sm:h-[45px]" />
+              <img src={logo2} alt="logo" width={70} height={70} className="sm:w-[45px] sm:h-[45px]" />
             </Link>
 
             {/* Links (desktop) */}
@@ -80,7 +80,7 @@ export default function Home() {
 
               <Link
                 to="/contact"
-                className="hidden sm:block font-almarai bg-red-600 text-white px-5 py-2 rounded-full whitespace-nowrap hover:bg-red-700 transition-colors"
+                className="hidden sm:block font-almarai bg-[#616161] text-white px-5 py-2 rounded-full whitespace-nowrap hover:bg-[#616161] transition-colors"
               >
                 {t("nav.contact")}
               </Link>
@@ -90,7 +90,7 @@ export default function Home() {
                 <button
                   onClick={() => i18n.changeLanguage("ar")}
                   className={`px-3 py-1 rounded-full text-xs font-almarai transition-colors ${
-                    i18n.language === "ar" ? "bg-red-600 text-white" : "text-white/70"
+                    i18n.language === "ar" ? "bg-[#616161] text-white" : "text-white/70"
                   }`}
                 >
                   {t("nav.langAr")}
@@ -98,7 +98,7 @@ export default function Home() {
                 <button
                   onClick={() => i18n.changeLanguage("en")}
                   className={`px-3 py-1 rounded-full text-xs transition-colors ${
-                    i18n.language === "en" ? "bg-red-600 text-white" : "text-white/70"
+                    i18n.language === "en" ? "bg-[#616161] text-white" : "text-white/70"
                   }`}
                 >
                   {t("nav.langEn")}
@@ -180,9 +180,9 @@ export default function Home() {
               style={{ fontFamily: "Almarai", fontWeight: 400, lineHeight: "100%" }}
               className="text-white mt-5 text-4xl sm:text-5xl md:text-[60px]"
             >
-              <span className="text-red-600"> {t("hero.subtitlePrefix")} </span>
+              <span className="text-[#616161]"> {t("hero.subtitlePrefix")} </span>
               {t("hero.subtitleMid")}
-              <span className="text-red-600">{t("hero.subtitleSuffix")}</span>
+              <span className="text-[#616161]">{t("hero.subtitleSuffix")}</span>
             </h1>
 
             <p className={`mt-8 max-w-lg font-almarai leading-8 ${muted} mx-auto lg:mx-0`}>
@@ -192,7 +192,7 @@ export default function Home() {
             <div className="flex gap-4 mt-10 justify-stART">
               <Link
                 to="/about"
-                className="px-7 py-3 font-almarai rounded-lg border border-[#D32F2F] text-[#D32F2F] hover:bg-[#D32F2F] hover:text-white duration-300"
+                className="px-7 py-3 font-almarai rounded-lg border border-[#616161] text-[#616161] hover:bg-[#616161] hover:text-white duration-300"
               >
                 {t("hero.learnMore")}
               </Link>
@@ -210,13 +210,13 @@ export default function Home() {
                 key={item.key}
                 className={`flex flex-col justify-center items-center gap-3 sm:gap-4 py-6 sm:py-8 border-r border-b lg:border-b-0 ${border}`}
               >
-                <item.icon size={28} className="text-red-600" />
+                <item.icon size={28} className="text-[616161]" />
                 <span className={`text-xs sm:text-sm font-almarai text-center px-2 ${muted}`}>
                   {t(`audiences.${item.key}`)}
                 </span>
               </div>
             ))}
-            <div className="col-span-2 sm:col-span-3 lg:col-span-1 bg-gradient-to-r to-[#D32F2F] from-[#2B2B2B] p-2 rounded-2xl flex flex-col justify-center items-center text-white p-7">
+            <div className="col-span-2 sm:col-span-3 lg:col-span-1 bg-gradient-to-r to-[#616161] from-[#2B2B2B] p-2 rounded-2xl flex flex-col justify-center items-center text-white p-7">
               <h3 className="mt-4 font-almarai font-bold text-lg">{t("hero.customPlatformTitle")}</h3>
               <span className="text-sm font-almarai">{t("hero.customPlatformDesc")}</span>
             </div>
