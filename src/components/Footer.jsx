@@ -4,7 +4,7 @@ import HorsemarkIcon from "./HorsemarkIcon";
 import { NAV_LINKS } from "../data/content";
 import { useTheme } from "../context/ThemeContext";
 import footer from "../assets/footer.png";
-import logo from "../assets/logo.png";
+import logo2 from "../assets/logo2.png";
 import { useTranslation } from "react-i18next";
 
 export default function Footer() {
@@ -24,7 +24,7 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-7 py-12 grid md:grid-cols-3 gap-10">
         <div>
           <div className="flex items-center gap-2.5 mb-4">
-            <img src={logo} alt={t("footer.logoAlt")} height={150} width={150} />
+            <img src={logo2} alt={t("footer.logoAlt")} height={150} width={150} />
           </div>
           <p className={`text-sm text-base font-almarai leading-8 mb-5 max-w-xs `}>
             {t("footer.description")}

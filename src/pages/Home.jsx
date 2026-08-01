@@ -138,7 +138,7 @@ export default function Home() {
                 <button
                   onClick={() => i18n.changeLanguage("ar")}
                   className={`flex-1 py-2 rounded-full text-sm font-almarai border ${border} ${
-                    i18n.language === "ar" ? "bg-red-600 text-white" : "text-white/70"
+                    i18n.language === "ar" ? "bg-[#616161] text-white" : "text-white/70"
                   }`}
                 >
                   {t("nav.langAr")}
@@ -146,7 +146,7 @@ export default function Home() {
                 <button
                   onClick={() => i18n.changeLanguage("en")}
                   className={`flex-1 py-2 rounded-full text-sm border ${border} ${
-                    i18n.language === "en" ? "bg-red-600 text-white" : "text-white/70"
+                    i18n.language === "en" ? "bg-[#616161] text-white" : "text-white/70"
                   }`}
                 >
                   {t("nav.langEn")}
@@ -156,7 +156,7 @@ export default function Home() {
               <Link
                 to="/contact"
                 onClick={() => setMenuOpen(false)}
-                className="font-almarai text-center bg-red-600 text-white px-5 py-3 rounded-full mt-4 hover:bg-red-700 transition-colors"
+                className="font-almarai text-center bg-[#616161] text-white px-5 py-3 rounded-full mt-4 hover:bg-[#616161] transition-colors"
               >
                 {t("nav.contact")}
               </Link>
